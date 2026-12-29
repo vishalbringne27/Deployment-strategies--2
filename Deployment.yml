@@ -16,6 +16,6 @@ spec:
     spec:
       containers:
         - name: nginx-container
-          image: mayurpandit25/laptop:v1
+          image:  mayurpandit25/ecommerce-cartify:v1.0
           ports:
             - containerPort: 80
